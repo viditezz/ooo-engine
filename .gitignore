@@ -1,0 +1,16 @@
+# simulator output
+sim/*
+!sim/sim_run.sh
+*.vcd
+*.shm/
+*.log
+*.key
+simv*
+simr*
+cov_work/
+xcelium.d/
+INCA_libs/
+work/
+*.ucdb
+csrc/
+*.vdb

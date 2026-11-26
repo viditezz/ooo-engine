@@ -1,0 +1,46 @@
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+<> User: 24bvd0167
+
+Host: cadence-server.vit.ac.in
+
+Report date: Thu 26 Nov 2026 20:53:33 IST
+
+Report options: -detail -metrics covergroup -out functional_cov_report.txt
+
+Coverage database path: /home/userdata/24bvd0167/ASIC_Design/ooo_engine/sim/cov_work/scope/seed1
+
+Coverage model files: /home/userdata/24bvd0167/ASIC_Design/ooo_engine/sim/cov_work/scope/icc_23fcbe98_075e8b62.ucm
+
+Coverage data files: /home/userdata/24bvd0167/ASIC_Design/ooo_engine/sim/cov_work/scope/seed1/icc_23fcbe98_075e8b62.ucd
+
+CCF files:  None
+
+
+Coverage database date: Thu 26 Nov 2026 20:53:27 IST
+
+*** There were no refinement files applied ***
+
+  <>
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><>
+
+Coverage Table Legend
+---------------------
+  EXCL       excluded using refinement rule
+  P-EXCL     excluded from parent
+  U-EXCL     excluded and unreachable by IEV
+  T-EXCL     excluded from type
+  S-EXCL     smart excluded using refinement rule
+  EXCL(S)    smart indirect excluded
+  EMPTY      all children are excluded
+  CONST      marked constant during simulation
+  IGN        marked ignored during simulation
+  UNG        marked ungradeable during simulation
+  DES        marked deselected during simulation
+  UNR        marked unreachable by IEV
+  UNG-Expr   expression marked ungradeable during simulation
+  UNG-Toggle toggle marked ungradeable during simulation
+
+
+Uncovered CoverGroup Detail Report, Instance Based
+==================================================
+
